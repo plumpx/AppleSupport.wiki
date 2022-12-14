@@ -6,9 +6,9 @@ The blacklist command is used to blacklist users from opening tickets with Apple
 Command can only be used in a ticket channel.
 > This is due to the channel is used to identify who to blacklist. No reason to blacklist a user who is not spamming support.
 
-| Parameter  | Required* | Additional Info
-| ------------- | ------------- | ------------- |
-| reason  | true | Minimum Length is 5 Character |
+| Parameter  | Required* | Additional Info |
+| ---------- | --------- | --------------- |
+| reason     | true      | Minimum Length is 5 Character |
 
 
 
