@@ -1,0 +1,22 @@
+# /close
+
+The close command simply closes a users ticket. Closing a ticket should only be done when it is understood the user has received the help they requested and there is no reason to continue. Keep in mind a user can easily reopen their ticket once closed.
+
+## Execution Information
+Command can only be used in a ticket channel.
+* Ticket Log is generated and posted in [![#logs](https://img.shields.io/static/v1?label=&message=%23logs&color=5865F2)](https://discord.com/channels/932058787785879563/933558202442854440)
+* Thread channel removes unnecessary tags `🟢 Waiting for User` `🔴 Waiting for Staff` `⛔ Admin` `🏳️‍🌈 Stoned` 
+* Thread is Locked & Archived
+* User is sent a DM regarding their ticket being closed.
+
+## Extra Information
+**Reopen Tickets**
+<br>
+After you close a ticket the user will receive a DM indicating their ticket was closed and a button to [![reopen](https://img.shields.io/badge/-reopen%20ticket-BF3537?style=for-the-badge)](https://github.com/plumpx/AppleSupport/wiki/reopen).
+
+<img src="https://user-images.githubusercontent.com/63246000/207490925-610cfdd0-e424-4571-a838-79879ade1acd.png" width=25% height=25%>
+
+**Ticket Automatically Closing**
+<br>
+The `/close` command has nothing to do with tickets automatically closing. Tickets can automatically close when a user is [inactive](https://github.com/plumpx/AppleSupport/wiki/ianctive) for 6+ hours.
+
