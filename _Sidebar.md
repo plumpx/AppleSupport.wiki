@@ -5,7 +5,7 @@
 | - | - | - |
 | [/blacklist](https://github.com/plumpx/AppleSupport/wiki/blacklist) |  [/clone](https://github.com/plumpx/AppleSupport/wiki/clone) |  [/close](https://github.com/plumpx/AppleSupport/wiki/close) | 
 | [/fbi](https://github.com/plumpx/AppleSupport/wiki/fbi) |  /generate |  /help | 
-| /link |  /logs |  /note | 
+| [/link](https://github.com/plumpx/AppleSupport/wiki/link) |  /logs |  /note | 
 | /order |  /reactions |  /reset | 
 | /rrcommands |  /subs | [/tag](https://github.com/plumpx/AppleSupport/wiki/tag) | 
 | /translate |
