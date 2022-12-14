@@ -1,5 +1,5 @@
 Apple Support Bot Wiki
-### Apple Support Wiki Contributors
+### Active Contributors
 
 <table id="wikiContributors">
     <thead>
