@@ -1,4 +1,5 @@
 # Apple Support Index
 
-Commands
+[Commands](https://github.com/plumpx/AppleSupport/wiki/Commands)
+
 Functions
