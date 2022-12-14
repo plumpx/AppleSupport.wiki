@@ -2,13 +2,4 @@
 
 Everything regarding Apple Support bot will be posted here in detail.
 
-### [Commands](https://github.com/plumpx/AppleSupport/wiki/Commands) | Buttons | Events
-
-
-***
-
-
-### Apple Support Wiki Contributors
-[@plumpx](https://github.com/plumpx)
---- |
-![@plumpx](https://avatars.githubusercontent.com/plumpx?s=150&v=1)
+### [Commands](https://github.com/plumpx/AppleSupport/wiki/Commands) | [Buttons](https://github.com/plumpx/AppleSupport/wiki/Buttons) | [Events](https://github.com/plumpx/AppleSupport/wiki/Events)
