@@ -2,7 +2,7 @@
 
 The clone commands is a ADMINISTRATOR command. It is used to copy/paste a FBI panel account with a new username. It should primary be used in the event 2 users have the same FBI username and are unable to login. 
 
-❗ Before using this command ensure the issue is in fact a duplicate account. To check use the [/fbi username](https://github.com/plumpx/AppleSupport/wiki/fbi) command and to scan for usernames. Begin typing their current username and it will display a list. You should see 2 accounts with the same username different cAsE.
+❗ Before using this command ensure the issue is in fact a duplicate account. To check use the [/fbi username](https://github.com/plumpx/AppleSupport/wiki/fbi#subcommand-username) command and to scan for usernames. Begin typing their current username and it will display a list. You should see 2 accounts with the same username different cAsE.
 
 <img src="https://user-images.githubusercontent.com/63246000/207488933-07512a5c-7faa-46fc-ac5f-7984a2753945.png" width=35% height=35%>
 
