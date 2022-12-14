@@ -1,3 +1,14 @@
-Welcome to the AppleSupport wiki!
+# Apple Support Wiki
 
-Here you will find and learn everything about the Apple Support bot functions and commands.
+Everything regarding Apple Support bot will be posted here in detail.
+
+### [Commands](https://github.com/plumpx/AppleSupport/wiki/Commands) | Buttons | Events
+
+
+***
+
+
+### Apple Support Wiki Contributors
+[@plumpx](https://github.com/plumpx)
+--- |
+![@plumpx](https://avatars.githubusercontent.com/plumpx?s=150&v=1)
