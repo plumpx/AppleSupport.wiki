@@ -7,8 +7,7 @@
 | [/fbi](https://github.com/plumpx/AppleSupport/wiki/fbi) |  /generate |  /help | 
 | [/link](https://github.com/plumpx/AppleSupport/wiki/link) |  /logs |  /note | 
 | /order |  /reactions |  /reset | 
-| /rrcommands |  /subs | [/tag](https://github.com/plumpx/AppleSupport/wiki/tag) | 
-| /translate |
+|  /subs | [/tag](https://github.com/plumpx/AppleSupport/wiki/tag) | /translate |
 
 ### [Buttons](https://github.com/plumpx/AppleSupport/wiki/Buttons)
 | | | |
