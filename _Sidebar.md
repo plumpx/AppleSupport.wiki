@@ -1,6 +1,7 @@
 # Apple Support Index
 
-| [Commands](https://github.com/plumpx/AppleSupport/wiki/Commands) | | |
+### [Commands](https://github.com/plumpx/AppleSupport/wiki/Commands)
+| | | |
 | - | - | - |
 | [/blacklist](https://github.com/plumpx/AppleSupport/wiki/blacklist) | [/clone](https://github.com/plumpx/AppleSupport/wiki/404) | [/close](https://github.com/plumpx/AppleSupport/wiki/404) |
 | [/fbi](https://github.com/plumpx/AppleSupport/wiki/404) | [/generate](https://github.com/plumpx/AppleSupport/wiki/XXXXXXXXXXXXXX) | [/help](https://github.com/plumpx/AppleSupport/wiki/404) |
@@ -8,7 +9,8 @@
 | [/order](https://github.com/plumpx/AppleSupport/wiki/404) | [/reactions](https://github.com/plumpx/AppleSupport/wiki/XXXXXXXXXXXXXX) | [/reset](https://github.com/plumpx/AppleSupport/wiki/404) |
 | [/subs](https://github.com/plumpx/AppleSupport/wiki/404) | [/tag](https://github.com/plumpx/AppleSupport/wiki/XXXXXXXXXXXXXX) | [/translate](https://github.com/plumpx/AppleSupport/wiki/404) |
 
-| [Buttons](https://github.com/plumpx/AppleSupport/wiki/Buttons) | | |
+### [Buttons](https://github.com/plumpx/AppleSupport/wiki/Buttons)
+| | | |
 | :---: | :---: | :---: |
  | [![2fasetup](https://img.shields.io/badge/-2fasetup-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![addtime](https://img.shields.io/badge/-addtime-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![blremove](https://img.shields.io/badge/-blremove-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | 
  | [![borosreset](https://img.shields.io/badge/-borosreset-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![closeaccept](https://img.shields.io/badge/-closeaccept-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![closedeny](https://img.shields.io/badge/-closedeny-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | 
@@ -21,7 +23,8 @@
  | [![sendkeysellix](https://img.shields.io/badge/-sendkeysellix-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![sendkeyselly](https://img.shields.io/badge/-sendkeyselly-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![staffkey](https://img.shields.io/badge/-staffkey-4E59D6?style=for-the-badge)](https://codewithmosh.com/) |
  | [![ticket](https://img.shields.io/badge/-ticket-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![unlink](https://img.shields.io/badge/-unlink-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![verifycode](https://img.shields.io/badge/-verifycode-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | 
 
-| [Events](https://github.com/plumpx/AppleSupport/wiki/Events) | |
+### [Events](https://github.com/plumpx/AppleSupport/wiki/Events)
+| | |
 | - | - |
 | [2fachannel](https://github.com/plumpx/AppleSupport/wiki/404) | [accountembed](https://github.com/plumpx/AppleSupport/wiki/404) | 
 | [addhelp](https://github.com/plumpx/AppleSupport/wiki/404) | [autoclose](https://github.com/plumpx/AppleSupport/wiki/404) | 
