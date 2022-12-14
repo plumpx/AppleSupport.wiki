@@ -20,3 +20,16 @@
  | [![seefeedbacksellix](https://img.shields.io/badge/-seefeedbacksellix-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![seekeysellix](https://img.shields.io/badge/-seekeysellix-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![sendfeedbacksellix](https://img.shields.io/badge/-sendfeedbacksellix-4E59D6?style=for-the-badge)](https://codewithmosh.com/) |
  | [![sendkeysellix](https://img.shields.io/badge/-sendkeysellix-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![sendkeyselly](https://img.shields.io/badge/-sendkeyselly-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![staffkey](https://img.shields.io/badge/-staffkey-4E59D6?style=for-the-badge)](https://codewithmosh.com/) |
  | [![ticket](https://img.shields.io/badge/-ticket-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![unlink](https://img.shields.io/badge/-unlink-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | [![verifycode](https://img.shields.io/badge/-verifycode-4E59D6?style=for-the-badge)](https://codewithmosh.com/) | 
+
+| [Events](https://github.com/plumpx/AppleSupport/wiki/Events) | | |
+| - | - | - |
+| [2fachannel](https://github.com/plumpx/AppleSupport/wiki/404) | [accountembed](https://github.com/plumpx/AppleSupport/wiki/404) | [addhelp](https://github.com/plumpx/AppleSupport/wiki/404) | 
+| [autoclose](https://github.com/plumpx/AppleSupport/wiki/404) | [checkchannels](https://github.com/plumpx/AppleSupport/wiki/404) | [dbsetup](https://github.com/plumpx/AppleSupport/wiki/404) | 
+| [deletemessage](https://github.com/plumpx/AppleSupport/wiki/404) | [editmessage](https://github.com/plumpx/AppleSupport/wiki/404) | [errorhandler](https://github.com/plumpx/AppleSupport/wiki/404) | 
+| [fbisubs](https://github.com/plumpx/AppleSupport/wiki/404) | [feedbackrespond](https://github.com/plumpx/AppleSupport/wiki/404) | [getkey](https://github.com/plumpx/AppleSupport/wiki/404) | 
+| [getkeydash](https://github.com/plumpx/AppleSupport/wiki/404) | [getuser](https://github.com/plumpx/AppleSupport/wiki/404) | [inactive](https://github.com/plumpx/AppleSupport/wiki/404) | 
+| [link](https://github.com/plumpx/AppleSupport/wiki/404) | [music](https://github.com/plumpx/AppleSupport/wiki/404) | [noteembed](https://github.com/plumpx/AppleSupport/wiki/404) | 
+| [oldnews](https://github.com/plumpx/AppleSupport/wiki/404) | [sellixembed](https://github.com/plumpx/AppleSupport/wiki/404) | [sellixfeedbackkey](https://github.com/plumpx/AppleSupport/wiki/404) | 
+| [sellixticket](https://github.com/plumpx/AppleSupport/wiki/404) | [setpass](https://github.com/plumpx/AppleSupport/wiki/404) | [staffrespond](https://github.com/plumpx/AppleSupport/wiki/404) | 
+| [staffrespondsellix](https://github.com/plumpx/AppleSupport/wiki/404) | [staffstats](https://github.com/plumpx/AppleSupport/wiki/404) | [ticket](https://github.com/plumpx/AppleSupport/wiki/404) |
+| [webhooknews](https://github.com/plumpx/AppleSupport/wiki/404) | [yandex](https://github.com/plumpx/AppleSupport/wiki/404) |
