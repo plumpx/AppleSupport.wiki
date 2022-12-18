@@ -5,7 +5,7 @@ Apple Support Bot Wiki
     <thead>
         <tr>
             <th>plump<br><a href="https://github.com/plumpx">@plumpx</a></th>
-            <th>Ragnar Lodbrok<br><a href="https://github.com/yoohoomeehoo">@yoohoomeehoo</a></th>
+            <th>Ragnar Lodbrok<br><a href="https://github.com/yoohoomeehoo">@RagnarTheGreat</a></th>
             <th>Sampie<br><a href="https://github.com/fortnite-bot">@fortnite-bot</a></th>
         </tr>
     </thead>
