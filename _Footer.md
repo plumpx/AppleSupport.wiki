@@ -1,4 +1,5 @@
-Apple Support Bot Wiki
+## Apple Support Bot Wiki<br>
+*⚠️ This wiki is designed to help explain and train new staff members on the Apple Support bot. If you are not support and need help please join [Apple Discord](https://discord.gg/2GCeesAD4A) and contact the Apple Support bot.*
 ### Active Contributors
 
 <table id="wikiContributors">
