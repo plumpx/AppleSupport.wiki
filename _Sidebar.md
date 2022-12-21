@@ -1,13 +1,33 @@
 # Apple Support Index
 
 ### [Commands](https://github.com/plumpx/AppleSupport/wiki/Commands)
-| | | |
-| - | - | - |
-| [/blacklist](https://github.com/plumpx/AppleSupport/wiki/command-blacklist) |  [/clone](https://github.com/plumpx/AppleSupport/wiki/command-clone) |  [/close](https://github.com/plumpx/AppleSupport/wiki/command-close) | 
-| [/fbi](https://github.com/plumpx/AppleSupport/wiki/command-fbi) |  [/generate](https://github.com/plumpx/AppleSupport/wiki/command-generate) |  [/help](https://github.com/plumpx/AppleSupport/wiki/command-help) | 
-| [/link](https://github.com/plumpx/AppleSupport/wiki/command-link) |  [/logs](https://github.com/plumpx/AppleSupport/wiki/command-logs) |  [/note](https://github.com/plumpx/AppleSupport/wiki/command-note) | 
-| [/order](https://github.com/plumpx/AppleSupport/wiki/command-order) |  [/reactions](https://github.com/plumpx/AppleSupport/wiki/command-reactions) |  [/reset](https://github.com/plumpx/AppleSupport/wiki/command-reset) | 
-|  ~~/subs~~ | [/tag](https://github.com/plumpx/AppleSupport/wiki/command-tag) | [/translate](https://github.com/plumpx/AppleSupport/wiki/command-translate) |
+<table class="commands">
+	<tr>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-blacklist">/blacklist</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-clone">/clone</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-close">/close</a></td>
+	</tr>
+	<tr>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-fbi">/fbi</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-generate">/generate</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-help">/help</a></td>
+	</tr>
+	<tr>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-link">/link</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-logs">/logs</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-music">/music</a></td>
+	</tr>
+	<tr>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-note">/note</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-order">/order</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-reactions">/reactions</a></td>
+	</tr>
+	<tr>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-reset">/reset</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-tag">/tag</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-translate">/translate</a></td>
+	</tr>
+</table>
 
 ### [Buttons](https://github.com/plumpx/AppleSupport/wiki/Buttons)
 | | | |
