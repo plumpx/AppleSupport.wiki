@@ -1,7 +1,9 @@
 # Apple Support Index
 
-### [Commands](https://github.com/plumpx/AppleSupport/wiki/Commands)
 <table class="commands">
+	<tr>
+	<th colspan="3"><h1><a href="https://github.com/plumpx/AppleSupport/wiki/Commands">Commands</a></h1></th>
+	</tr>
 	<tr>
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-blacklist">/blacklist</a></td>
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-clone">/clone</a></td>
