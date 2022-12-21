@@ -3,11 +3,11 @@
 ### [Commands](https://github.com/plumpx/AppleSupport/wiki/Commands)
 | | | |
 | - | - | - |
-| [/blacklist](https://github.com/plumpx/AppleSupport/wiki/blacklist) |  [/clone](https://github.com/plumpx/AppleSupport/wiki/clone) |  [/close](https://github.com/plumpx/AppleSupport/wiki/close) | 
-| [/fbi](https://github.com/plumpx/AppleSupport/wiki/fbi) |  [/generate](https://github.com/plumpx/AppleSupport/wiki/generate) |  [/help](https://github.com/plumpx/AppleSupport/wiki/help) | 
-| [/link](https://github.com/plumpx/AppleSupport/wiki/link) |  [/logs](https://github.com/plumpx/AppleSupport/wiki/logs) |  [/note](https://github.com/plumpx/AppleSupport/wiki/note) | 
-| [/order](https://github.com/plumpx/AppleSupport/wiki/order) |  [/reactions](https://github.com/plumpx/AppleSupport/wiki/reactions) |  /reset | 
-|  /subs | [/tag](https://github.com/plumpx/AppleSupport/wiki/tag) | [/translate](https://github.com/plumpx/AppleSupport/wiki/translate) |
+| [/blacklist](https://github.com/plumpx/AppleSupport/wiki/command-blacklist) |  [/clone](https://github.com/plumpx/AppleSupport/wiki/command-clone) |  [/close](https://github.com/plumpx/AppleSupport/wiki/command-close) | 
+| [/fbi](https://github.com/plumpx/AppleSupport/wiki/command-fbi) |  [/generate](https://github.com/plumpx/AppleSupport/wiki/command-generate) |  [/help](https://github.com/plumpx/AppleSupport/wiki/command-help) | 
+| [/link](https://github.com/plumpx/AppleSupport/wiki/command-link) |  [/logs](https://github.com/plumpx/AppleSupport/wiki/command-logs) |  [/note](https://github.com/plumpx/AppleSupport/wiki/command-note) | 
+| [/order](https://github.com/plumpx/AppleSupport/wiki/command-order) |  [/reactions](https://github.com/plumpx/AppleSupport/wiki/command-reactions) |  /reset | 
+|  /subs | [/tag](https://github.com/plumpx/AppleSupport/wiki/command-tag) | [/translate](https://github.com/plumpx/AppleSupport/wiki/command-translate) |
 
 ### [Buttons](https://github.com/plumpx/AppleSupport/wiki/Buttons)
 | | | |
