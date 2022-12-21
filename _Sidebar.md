@@ -7,7 +7,7 @@
 | [/fbi](https://github.com/plumpx/AppleSupport/wiki/fbi) |  [/generate](https://github.com/plumpx/AppleSupport/wiki/generate) |  [/help](https://github.com/plumpx/AppleSupport/wiki/help) | 
 | [/link](https://github.com/plumpx/AppleSupport/wiki/link) |  [/logs](https://github.com/plumpx/AppleSupport/wiki/logs) |  [/note](https://github.com/plumpx/AppleSupport/wiki/note) | 
 | /order |  /reactions |  /reset | 
-|  /subs | [/tag](https://github.com/plumpx/AppleSupport/wiki/tag) | /translate |
+|  /subs | [/tag](https://github.com/plumpx/AppleSupport/wiki/tag) | [/translate](https://github.com/plumpx/AppleSupport/wiki/translate) |
 
 ### [Buttons](https://github.com/plumpx/AppleSupport/wiki/Buttons)
 | | | |
