@@ -1,4 +1,4 @@
-# Apple Support Index 5
+# Apple Support Index
 
 ### [Commands](https://github.com/plumpx/AppleSupport/wiki/Commands)
 | | | |
@@ -6,7 +6,7 @@
 | [/blacklist](https://github.com/plumpx/AppleSupport/wiki/command-blacklist) |  [/clone](https://github.com/plumpx/AppleSupport/wiki/command-clone) |  [/close](https://github.com/plumpx/AppleSupport/wiki/command-close) | 
 | [/fbi](https://github.com/plumpx/AppleSupport/wiki/command-fbi) |  [/generate](https://github.com/plumpx/AppleSupport/wiki/command-generate) |  [/help](https://github.com/plumpx/AppleSupport/wiki/command-help) | 
 | [/link](https://github.com/plumpx/AppleSupport/wiki/command-link) |  [/logs](https://github.com/plumpx/AppleSupport/wiki/command-logs) |  [/note](https://github.com/plumpx/AppleSupport/wiki/command-note) | 
-| [/order](https://github.com/plumpx/AppleSupport/wiki/command-order) |  [/reactions](https://github.com/plumpx/AppleSupport/wiki/command-reactions) |  /reset | 
+| [/order](https://github.com/plumpx/AppleSupport/wiki/command-order) |  [/reactions](https://github.com/plumpx/AppleSupport/wiki/command-reactions) |  [/reset](https://github.com/plumpx/AppleSupport/wiki/command-note) | 
 |  /subs | [/tag](https://github.com/plumpx/AppleSupport/wiki/command-tag) | [/translate](https://github.com/plumpx/AppleSupport/wiki/command-translate) |
 
 ### [Buttons](https://github.com/plumpx/AppleSupport/wiki/Buttons)
