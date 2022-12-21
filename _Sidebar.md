@@ -2,7 +2,7 @@
 
 <table class="commands">
 	<tr>
-	<th colspan="3"><h1><a href="https://github.com/plumpx/AppleSupport/wiki/Commands">Commands</a></h1></th>
+	<th colspan="3"><h2><a href="https://github.com/plumpx/AppleSupport/wiki/Commands">Commands</a></h2></th>
 	</tr>
 	<tr>
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-blacklist">/blacklist</a></td>
