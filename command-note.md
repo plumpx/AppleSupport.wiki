@@ -1,4 +1,4 @@
-# /note add `reason*` `user`<br>/note list `user`<br>/note remove `id*`
+# /note add `reason*` `user`<br>/note list `user`<br>/note remove `id*`<br><img src="https://plumps.net:1337/role2/?name=Support Command&color=%239B59B6">
 
 Apple notes system is to be used to keep records of actions and issues regarding users. This will help give other staff members information related to a user directly if they are to open a ticket with Apple Support at a later date. ❗ Notes are the first thing generated at the start of a ticket right below the starting embed.
 
