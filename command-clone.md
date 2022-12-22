@@ -1,4 +1,4 @@
-# /clone `old*` `new*`
+# /clone `old*` `new*`<br><img src="https://plumps.net:1337/role2/?name=Administrator Command&color=%23FF1414">
 
 The clone commands is a ADMINISTRATOR command. It is used to copy/paste a FBI panel account with a new username. It should primary be used in the event 2 users have the same FBI username and are unable to login. 
 
