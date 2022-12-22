@@ -9,14 +9,15 @@ Command can only be used in a ticket channel.
 * Thread is Locked & Archived
 * User is sent a DM regarding their ticket being closed.
 
+### Ticket Auto Closing
+Inactive tickets which are flagged `🟢 Waiting for User`, and the user has **not** responded within a reasonable time frame, will be closed automatically due to inactivity. This is voided if the ticket has `⛔ Admin` or `🏳️‍🌈 Stoned` tags. If these tags exist the inactive closing event is automatically disabled. This is why it is important to remove tags once the tag request has been completed. If you notice a ticket is waiting in limbo for a admin please directly tag the admin it is waiting for.
+> The "reasonable time frame" is currently under `6` hours. Anything past will be considered inactive.<br>
+
+> Inactive tickets are checked every `30 seconds`.
+
 ## Extra Information
 **Reopen Tickets**
 <br>
 After you close a ticket the user will receive a DM indicating their ticket was closed and a button to [![reopen](https://img.shields.io/badge/-reopen%20ticket-BF3537?style=for-the-badge)](https://github.com/plumpx/AppleSupport/wiki/reopen).
 
 <img src="https://user-images.githubusercontent.com/63246000/207490925-610cfdd0-e424-4571-a838-79879ade1acd.png" width=25% height=25%>
-
-**Ticket Automatically Closing**
-<br>
-The `/close` command has nothing to do with tickets automatically closing. Tickets can automatically close when a user is [inactive](https://github.com/plumpx/AppleSupport/wiki/ianctive) for 6+ hours.
-
