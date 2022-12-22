@@ -1,4 +1,4 @@
-# [Button] (blacklist) Undo <br><img src="https://plumps.net:1337/role2/?name=Administrator Command&color=%23FF1414">
+# [Button] (blacklist) Undo <br><img src="https://plumps.net:1337/role2/?name=Administrator Button&color=%23FF1414">
 
 The Undo button is a command for administrators of apple support to remove the [blacklist] (https://github.com/plumpx/AppleSupport/wiki/command-blacklist) of users that were wrongfully blacklisted by a staff member of apple support.
 
