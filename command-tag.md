@@ -1,4 +1,4 @@
-# /tag admin `reason` <br> /tag stoned `reason` <br> /tag developer `expected*` `unexpected*` <br> /tag waiting `waiting*` 
+# /tag admin `reason` <br> /tag stoned `reason` <br> /tag developer `expected*` `unexpected*` <br> /tag waiting `waiting*`<br><img src="https://plumps.net:1337/role2/?name=Support Command&color=%239B59B6">
 
 The tag command allows you to add or remove tags from a open ticket thread. This command can only be used in a ticket channel, because ticket channels are threads they can only obtain tags because normal channels can't
 
