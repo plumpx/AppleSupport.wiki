@@ -1,6 +1,7 @@
 # Apple Support Commands
 
 ### Support Commands
+<img src="https://plumps.net:1337/role2/?name=Support&color=%239B59B6"><br>
 
 | Command | Description
 | - | - |
@@ -16,11 +17,15 @@
 | [/translate](https://github.com/plumpx/AppleSupport/wiki/command-translate) | Translates a ticket to a specific language. |
 
 ### Sr Support Commands
+<img src="https://plumps.net:1337/role2/?name=Sr Support&color=%232ECC71"><br>
+
 | Command | Description
 | - | - |
 | [/reset](https://github.com/plumpx/AppleSupport/wiki/command-reset) | Reset HWID of a key. |
 
 ### Admin Commands
+<img src="https://plumps.net:1337/role2/?name=Administrator&color=%23FF1414"><br>
+
 | Command | Description
 | - | - |
 | [/clone](https://github.com/plumpx/AppleSupport/wiki/command-clone) | Clone a FBI Foundations account. This will ban original account and make new account. |
