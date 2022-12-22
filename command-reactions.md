@@ -1,4 +1,4 @@
-# /reaction `message*` `private`
+# /reaction `message*` `private`<br><img src="https://plumps.net:1337/role2/?name=Administrator Command&color=%23FF1414">
 
 This command is reserved for Support Managers and above only. It will allow the user to check the ✅ reaction of any message by the message ID. It will generate a list of who did and who didn't react ✅ to the message specified.
 
