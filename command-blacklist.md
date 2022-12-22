@@ -1,4 +1,4 @@
-# /blacklist `reason*`
+# /blacklist `reason*`<br><img src="https://plumps.net:1337/role2/?name=Support Command&color=%239B59B6">
 
 The blacklist command is used to blacklist users from opening tickets with Apple Support who are **continuously** spamming. This command should be considered a last resort option to prevent users from spamming and continuing to reopen/open new tickets.
 
