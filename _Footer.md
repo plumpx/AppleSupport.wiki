@@ -2,19 +2,4 @@
 *⚠️ This wiki is designed to help explain and train new staff members on the Apple Support bot. If you are not support and need help please join [Apple Discord](https://discord.gg/2GCeesAD4A) and contact the Apple Support bot.*
 ### Active Contributors
 
-<table id="wikiContributors">
-    <thead>
-        <tr>
-            <th>plump<br><a href="https://github.com/plumpx">@plumpx</a></th>
-            <th>Ragnar Lodbrok<br><a href="https://github.com/RagnarThegGreat">@RagnarTheGreat</a></th>
-            <th>Sampie<br><a href="https://github.com/fortnite-bot">@fortnite-bot</a></th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td align="left" valign="top"><img src="https://avatars.githubusercontent.com/plumpx?s=150&v=1" width=150 height=150><br><img src="https://plumps.net:1337/role/Administrator_FF1414"><br><img src="https://plumps.net:1337/role/Developer_69B816"></td>
-            <td align="left" valign="top"><img src="https://avatars.githubusercontent.com/yoohoomeehoo?s=150&v=1" width=150 height=150><br><img src="https://plumps.net:1337/role/Support Manager_CE1A57"></td>
-            <td align="left" valign="top"><img src="https://cdn.discordapp.com/emojis/1049333564057063484.png" width=150 height=150><br><img src="https://plumps.net:1337/role/Support Manager_CE1A57"></td>
-        </tr>
-    </tbody>
-</table>
+<a href="https://discord.com/users/780514956424642580"><img src="https://plumps.net:1337/discordStaff2/?image=https%3A%2F%2Fcdn.discordapp.com%2Favatars%2F780514956424642580%2F594b28bab735cde17ec5416b0f7f698b.png%3Fsize%3D1024&username=plump&date=January%2015%2C%202022&role=Administrator&color=%23ff1414" width=250 height=300 /></a><img src="https://plumps.net:1337/discordStaff2/?image=https%3A%2F%2Fcdn.discordapp.com%2Favatars%2F935810285921534004%2F10f14fd0ff94d7edb59e76a6b51003f9.png%3Fsize%3D1024&username=Sampie&date=September%2017%2C%202022&role=Support%20Manager&color=%23e91e63" width=250 height=300 /></a><img src="https://plumps.net:1337/discordStaff2/?image=https%3A%2F%2Fcdn.discordapp.com%2Favatars%2F619700453952847892%2F0337e6aafa18cebb40c755d3d6076ddb.png%3Fsize%3D1024&username=Ragnar%20Lodbrok&date=May%2013%2C%202022&role=Support%20Manager&color=%23e91e63" width=250 height=300 /></a>
