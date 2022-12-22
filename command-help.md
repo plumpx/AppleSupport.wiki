@@ -1,4 +1,4 @@
-# /help `query*`
+# /help `query*`<br><img src="https://plumps.net:1337/role2/?name=Support Command&color=%239B59B6">
 
 The help command is a command for all staff of Apple Support to send tutorials previously written in great detail by other staff members of all ranks. This is useful when a support member wants to search for a tutorial without having to scroll up the channel where support originally writes these tutorials. 
 
