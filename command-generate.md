@@ -1,4 +1,4 @@
-# /generate `game*` `duration*` `reason*` 
+# /generate `game*` `duration*` `reason*`<br><img src="https://plumps.net:1337/role2/?name=Administrator Command&color=%23FF1414">
 
 The generate command is a command for administrators of apple support to generate keys. This is usefull when a user purchases the wrong subscription, giving compensation, and rewarding a staff member for their hard work.  
 
