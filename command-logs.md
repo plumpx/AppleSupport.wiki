@@ -1,4 +1,4 @@
-# /logs `staff*` `time*`
+# /logs `staff*` `time*`<br><img src="https://plumps.net:1337/role2/?name=Administrator Command&color=%23FF1414">
 
 The logs command allows the executor to retrieve all ticket logs from the specified user during the specified time frame. The logs will be returned retrieved and compressed into a zip file. 
 
