@@ -1,4 +1,4 @@
-# /close
+# /close<br><img src="https://plumps.net:1337/role2/?name=Support Command&color=%239B59B6">
 
 The close command simply closes a users ticket. Closing a ticket should only be done when it is understood the user has received the help they requested and there is no reason to continue. Keep in mind a user can easily reopen their ticket once closed.
 
