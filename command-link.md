@@ -1,4 +1,4 @@
-# /link `username*`
+# /link `username*`<br><img src="https://plumps.net:1337/role2/?name=Administrator Command&color=%23FF1414">
 
 ⚠️ This command is no longer used but still added for specific cases. We recommend instead using the Link button from the sellix/shop embed. This command is also used to unlink users.
 
