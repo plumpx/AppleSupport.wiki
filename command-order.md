@@ -1,4 +1,4 @@
-# /order `shop*` `invoice*`
+# /order `shop*` `invoice*`<br><img src="https://plumps.net:1337/role2/?name=Support Command&color=%239B59B6">
 
 The order command allows staff members to check orders based on a shop and the order id. The shops are automatically listed as options and the invoice is the order/invoice ID for the order on that shop.
 
