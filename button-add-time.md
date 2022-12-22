@@ -1,4 +1,4 @@
-# [Button] add-time <br><img src="https://plumps.net:1337/role2/?name=Administrator Command&color=%23FF1414">
+# [Button] add-time <br><img src="https://plumps.net:1337/role2/?name=Administrator Button&color=%23FF1414">
 
 The add-time button is a command for administrators of apple support to add time to existing keys and subscriptions. This is useful when a user experiences issues with our services that are not able to be fixed by the users themselfs, and rewarding a staff member for their hard work.
 
