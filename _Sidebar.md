@@ -1,5 +1,6 @@
 # Apple Support Index
 
+<div align="center" class="nav-bar">
 <table class="commands">
 	<tr>
 	<th colspan="3"><h2><a href="https://github.com/plumpx/AppleSupport/wiki/Commands">Commands</a></h2></th>
@@ -67,3 +68,4 @@
 	<td colspan="2"><a href="https://github.com/plumpx/AppleSupport/wiki/event-news">Webhook News</a></td>
 	</tr>
 </table>
+</div>
