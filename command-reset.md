@@ -1,4 +1,4 @@
-# /reset password `reason*` `username`<br><img src="https://plumps.net:1337/role2/?name=Administrator Command&color=%23FF1414"><br>/reset key `key*` `reason*`<br>/reset username `reason*` `username`<br><img src="https://plumps.net:1337/role2/?name=Support Command&color=%239B59B6">
+# /reset password `reason*` `username`<br><img src="https://plumps.net:1337/role2/?name=Administrator Command&color=%23FF1414"><br>/reset key `key*` `reason*`<br>/reset username `reason*` `username`<br><img src="https://plumps.net:1337/role2/?name=Sr Support Command&color=%232ECC71">
 
 The reset command is reserved for server administrators only. This was a recent change to prevent abuse. The command is directly related to FBI account information. This command can be used in any channel.
 
