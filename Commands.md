@@ -9,7 +9,6 @@
 | [/close](https://github.com/plumpx/AppleSupport/wiki/command-close) | Closes a ticket. |
 | [/fbi](https://github.com/plumpx/AppleSupport/wiki/command-fbi) | Checks a specified key from FBI.Foundation |
 | [/help](https://github.com/plumpx/AppleSupport/wiki/command-help) | Quickly search help index for a solution. |
-| [/link](https://github.com/plumpx/AppleSupport/wiki/command-link) | Links a user from a ticket to a FBI panel account. |
 | [/note](https://github.com/plumpx/AppleSupport/wiki/command-note) | View / Manage user notes. |
 | [/order](https://github.com/plumpx/AppleSupport/wiki/command-order) | Request Order Details |
 | [/subs](https://github.com/plumpx/AppleSupport/wiki/command-subs) | Checks the subs for a FBI user. |
@@ -32,3 +31,4 @@
 | [/generate](https://github.com/plumpx/AppleSupport/wiki/command-generate) | Generate a key for FBI Panel |
 | [/logs](https://github.com/plumpx/AppleSupport/wiki/command-logs) | Get logs of a specified staff ID. |
 | [/reactions](https://github.com/plumpx/AppleSupport/wiki/command-reactions) | Check who has/hasnt reacted to a message... |
+| [/link](https://github.com/plumpx/AppleSupport/wiki/command-link) | Links a user from a ticket to a FBI panel account. |
