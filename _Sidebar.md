@@ -37,15 +37,19 @@
 	<th colspan="2"><h2><a href="https://github.com/plumpx/AppleSupport/wiki/Buttons">Buttons</a></h2></th>
 	</tr>
 	<tr>
-	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-add-time"><img src="https://img.shields.io/badge/-addtime-4E59D6?style=for-the-badge" alt="Add Time"></a></td>
-	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-blacklist-undo"><img src="https://img.shields.io/badge/-undo-BF3537?style=for-the-badge" alt="Undo"></a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-add-time"><img src="https://img.shields.io/badge/-add_time-4E59D6?style=for-the-badge" alt="Add Time"></a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-list-subs"><img src="https://img.shields.io/badge/-list_subs-4E59D6?style=for-the-badge" alt="Add Time"></a></td>
 	</tr>
 	<tr>
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-reset-hwid"><img src="https://img.shields.io/badge/-Reset HWID-BF3537?style=for-the-badge" alt="Reset HWID"></a></td>
-	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-link-fbi"><img src="https://img.shields.io/badge/-Link FBI-43B581?style=for-the-badge" alt="Link FBI"></a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-blacklist-undo"><img src="https://img.shields.io/badge/-undo-BF3537?style=for-the-badge" alt="Undo"></a></td>
 	</tr>
 	<tr>
 	<td colspan="2"><a href="https://github.com/plumpx/AppleSupport/wiki/button-confirm-email"><img src="https://img.shields.io/badge/-Request Email Verification-43B581?style=for-the-badge" alt="Request Email Verification"></a></td>
+	</tr>
+	<tr>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-view-sellix"><img src="https://img.shields.io/badge/-View on Sellix-43B581?style=for-the-badge" alt="View on Sellix"></a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-link-fbi"><img src="https://img.shields.io/badge/-Link FBI-43B581?style=for-the-badge" alt="Link FBI"></a></td>
 	</tr>
 </table>
 
