@@ -1,4 +1,4 @@
-# [Button] Reset-HWID  <br><img src="https://plumps.net:1337/role2/?name=Sr Support Button&color=%232ECC71">
+# [Button] Reset-HWID  <br><img src="https://plumps.net:1337/role2/?name=Sr Support Command&color=%232ECC71">
 
 The reset button is reserved for senior support and higher. The button is directly related to FBI account information.
 
