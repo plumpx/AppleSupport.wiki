@@ -1,6 +1,6 @@
-# /fbi username `username`<br>/fbi key `key`<br><img src="https://plumps.net:1337/role2/?name=Support Command&color=%239B59B6">
+# /panel username `username`<br>/panel key `key`<br><img src="https://plumps.net:1337/role2/?name=Support Command&color=%239B59B6">
 
-The FBI command accesses the FBI panel backend api to provide information regarding a username or key. This command can be used in any channel. If it is used in a ticket you can only lookup usernames linked to the ticket authors discord. This is designed to prevent confusion if someone else access ticket and sees a embed with account information.
+The Panel command accesses the Panel panel backend api to provide information regarding a username or key. This command can be used in any channel. If it is used in a ticket you can only lookup usernames linked to the ticket authors discord. This is designed to prevent confusion if someone else access ticket and sees a embed with account information.
 
 ## Subcommand `username`
 Provide a `username` to lookup a users data.
