@@ -35,11 +35,11 @@ To initiate the application process, users should type the following command in 
 
    - If the user passes the initial checks, a Discord modal will appear, allowing users to answer a series of questions:
    
-     - **Question 1**: Have you used our products before? (TextInput)
-     - **Question 2**: What timezone are you? (TextInput)
-     - **Question 3**: Do you have a microphone? (TextInput)
-     - **Question 4**: How many hours a week can you dedicate? (TextInput)
-     - **Question 5**: Current or Previous Experience? (TextInput)<br><img width="300" alt="image" src="https://github.com/plumpx/AppleSupport/assets/63246000/5d04abc2-6c2b-4649-9a97-562dacd27bc7">
+     - **Question 1**: Have you used our products before? (Paragraph Answer)
+     - **Question 2**: What timezone are you? (Short Answer)
+     - **Question 3**: Do you have a microphone? (Short Answer)
+     - **Question 4**: How many hours a week can you dedicate? (Short Answer)
+     - **Question 5**: Current or Previous Experience? (Paragraph Answer)<br><img width="300" alt="image" src="https://github.com/plumpx/AppleSupport/assets/63246000/5d04abc2-6c2b-4649-9a97-562dacd27bc7">
 
 
 4. **User Responses**
