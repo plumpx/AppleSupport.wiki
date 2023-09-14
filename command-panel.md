@@ -2,6 +2,8 @@
 
 The Panel command accesses the Panel panel backend api to provide information regarding a username or key. This command can be used in any channel. If it is used in a ticket you can only lookup usernames linked to the ticket authors discord. This is designed to prevent confusion if someone else access ticket and sees a embed with account information.
 
+_Command use to be `/fbi`_
+
 ## Subcommand `username`
 Provide a `username` to lookup a users data.
 
