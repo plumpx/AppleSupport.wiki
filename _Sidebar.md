@@ -71,5 +71,9 @@
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/event-music">Music</a></td>
 	<td colspan="2"><a href="https://github.com/plumpx/AppleSupport/wiki/event-news">Webhook News</a></td>
 	</tr>
+	<tr>
+	<td colspan="3"><a href="https://github.com/plumpx/AppleSupport/wiki/staff-applications">Staff Applications</a></td>
+	</tr>
+
 </table>
 </div>
