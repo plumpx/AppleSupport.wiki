@@ -76,8 +76,8 @@ _Only Support Managers or user with ADMINISTRATIVE permissions in the Support Se
 
 For this event to work correctly, the following channels need to exist in your Discord server:
 
-- #new-support
-- #「📝」applications
+- `#new-support`
+- `#「📝」applications`
 
 _(It's recommended to create a new one for each staff wave!)_
 
