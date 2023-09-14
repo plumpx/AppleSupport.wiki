@@ -79,6 +79,6 @@ For this event to work correctly, the following channels need to exist in your D
 - #new-support
 - #「📝」applications
 
-_(It's recommended to create a new one for each staff wave)_
+_(It's recommended to create a new one for each staff wave!)_
 
 This comprehensive guide outlines every aspect of the staff application program, from the initial command to the acceptance and denial processes. Make sure to configure your bot and Discord server accordingly to ensure a smooth application experience for your users.
