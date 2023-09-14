@@ -11,7 +11,7 @@
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-close">/close</a></td>
 	</tr>
 	<tr>
-	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-fbi">/fbi</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-panel">/panel</a></td>
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-generate">/generate</a></td>
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-help">/help</a></td>
 	</tr>
@@ -49,7 +49,7 @@
 	</tr>
 	<tr>
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-view-sellix"><img src="https://img.shields.io/badge/-View on Sellix-43B581?style=for-the-badge" alt="View on Sellix"></a></td>
-	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-link-fbi"><img src="https://img.shields.io/badge/-Link FBI-43B581?style=for-the-badge" alt="Link FBI"></a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/button-link-fbi"><img src="https://img.shields.io/badge/-Link FBI-43B581?style=for-the-badge" alt="Link Panel"></a></td>
 	</tr>
 </table>
 
