@@ -5,7 +5,7 @@ The Panel command accesses the Panel panel backend api to provide information re
 ## Subcommand `username`
 Provide a `username` to lookup a users data.
 
-<img src="https://user-images.githubusercontent.com/63246000/207493006-61352183-c2b5-4b87-a8fc-d0dda5ae87c1.png" width=35% height=35%>
+<img src="https://github.com/plumpx/AppleSupport/assets/63246000/e6b68fbf-88e5-487c-94c9-e223d0d64bae.png" width=35% height=35%>
 
 The embed will display the `username` information such as the creation date, UUID (Hardware ID), and Subscriptions.
 
