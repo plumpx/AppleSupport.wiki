@@ -1,6 +1,6 @@
 # Staff Applications Program
 
-## Overview2
+## Overview
 
 The staff applications program is a feature in our Discord server that allows users to apply for staff positions through a structured application process. This document provides a comprehensive breakdown of how the application process works, including the commands, checks, and actions involved.
 
