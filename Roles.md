@@ -8,7 +8,7 @@
 | @Developer         | - Working closely with the development team on creating new features for Apple's support bot | N/A                        | Plump (Hand-picked)   |
 | @Sr Support        | - Resetting fbi.foundation HWID's<br>- Being a role model for support members<br>- Training and handling Trial Support | Support and Trial Support   | Support Managers (Promoted) |
 | @Support           | - Assisting users with everyday needs<br>- Collaborating with other support members | N/A                        | Support Managers (Promoted) |
-| @Trial Support     | - Completing a trial period to prove suitability<br>- Handling support responsibilities efficiently<br>- Collaborating effectively as part of a team | N/A                        | Support Admins (Promoted) |
+| @Trial Support     | - Completing a trial period to prove suitability<br>- Handling support responsibilities efficiently<br>- Collaborating effectively as part of a team | N/A                        | Support Manager (Hand-picked) |
 
 # Apple Support Additional Roles
 
