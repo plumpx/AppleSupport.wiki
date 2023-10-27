@@ -44,7 +44,15 @@ Now, let's explore how ratings (⭐, 🟢, 🟠, 🔴, 💀) are determined:
 - 🔴: (Half of Orange) Responses / 2 / Active Staff
 - 💀: Set to 3 Responses per day
 
+**New staff:** For newly on-boarded staff members, their Responses are determined based on the days they have been in staff. Keep an eye out for staff with a 🆕 tag next to their name. If they have this tag, it will display the number of days they have been a part of the team. Instead of being judged based on the standard X amount of days, new staff members will always be in the red category until they accumulate a significant amount of work. This approach aims to encourage new staff members to start off in the ⭐ group to provide them with motivation and support as they begin their journey with us.
+
 **Remember:** These numbers are recalculated every 1 minute based on the past X amount of days. So, your performance will change frequently.
+
+## Staff Perks
+
+Staff perks are provided to staff who meet or exceed the requirements set in the ⭐ and 🟢 sections. These perks include access to reward keys, which can be generated in the `#「🔑」staff-perks` channel. It's important to note that as time passes and games are added or removed, rewards are subject to change or may not exist at all, so please don't have expectations regarding them.
+
+Please be aware that to be eligible to claim your rewards, you are required to be a part of the staff team for a minimum of **7 days**. This waiting period ensures that staff members have a reasonable tenure before accessing these benefits.
 
 ## Conclusion
 
