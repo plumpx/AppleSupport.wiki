@@ -63,7 +63,7 @@
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/event-stats">Staff Stats</a></td>
 	</tr>
 	<tr>
-	<td><a href="https://github.com/plumpx/AppleSupport/wiki/event-add-help">Adding Solution</a></td>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-help">Adding Solution</a></td>
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-close#ticket-auto-closing">Auto Ticket Close</a></td>
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/event-errors">Errors</a></td>
 	</tr>
