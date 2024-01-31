@@ -30,6 +30,11 @@
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-tag">/tag</a></td>
 	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-translate">/translate</a></td>
 	</tr>
+	<tr>
+	<td><a href="https://github.com/plumpx/AppleSupport/wiki/command-secret">/secret</a></td>
+	<td></td>
+	<td></td>
+	</tr>
 </table>
 
 <table class="buttons">
